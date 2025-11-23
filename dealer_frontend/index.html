@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Price Comparison Dashboard</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>Price Comparison</h1>
+      <p class="subtitle">
+        Product Details (Python) + Dealer Pricing (Node.js) + Frontend
+      </p>
+    </header>
+
+    <main>
+      <section class="card">
+        <h2>1. Select Product</h2>
+        <div class="field">
+          <label for="productSelect">Product</label>
+          <select id="productSelect">
+            <option value="">Loading products...</option>
+          </select>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>2. Dealers & Prices</h2>
+        <div class="field">
+          <label for="dealerSelect">Dealer</label>
+          <select id="dealerSelect" disabled>
+            <option value="">Select a product first</option>
+          </select>
+        </div>
+        <div class="prices">
+          <div class="price-box">
+            <h3>Selected dealer price</h3>
+            <p id="singlePrice" class="price-text">–</p>
+          </div>
+          <div class="price-box">
+            <h3>All dealers for this product</h3>
+            <ul id="allPrices" class="price-list"></ul>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Deployed as 3 microservices on IBM Cloud Code Engine • Demo project</p>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
